@@ -22,7 +22,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || inputs.pr || github.sha }}
+  # The event is part of the name: a push to a pull request must not cancel the binding run.
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || inputs.pr || github.sha }}
   cancel-in-progress: true
 
 jobs:
