@@ -1,0 +1,16 @@
+{
+  "slug": "gigaminx-upper",
+  "title": {
+    "en": "Solve every Gigaminx in at most N moves",
+    "ja": "ギガミンクスを N 手以内で解けることの証明"
+  },
+  "type": "record",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null,
+  "record": {
+    "better": "lower",
+    "current": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "cube-qtm-lower",
+  "title": {
+    "en": "Prove that some 3×3×3 position needs N quarter turns",
+    "ja": "3×3×3 に N 手以上かかる局面があることの証明（QTM）"
+  },
+  "type": "record",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null,
+  "record": {
+    "better": "higher",
+    "current": null
+  }
+}

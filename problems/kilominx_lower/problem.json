@@ -1,0 +1,16 @@
+{
+  "slug": "kilominx-lower",
+  "title": {
+    "en": "Some Kilominx position needs at least N turns",
+    "ja": "キロミンクスに N 手以上かかる局面があることの証明"
+  },
+  "type": "record",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null,
+  "record": {
+    "better": "higher",
+    "current": null
+  }
+}

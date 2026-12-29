@@ -1,0 +1,15 @@
+{
+  "challenge_module": "problems.master_kilominx_upper.Challenge",
+  "solution_module": "problems.master_kilominx_upper.Solution",
+  "theorem_names": [
+    "master_kilominx_upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "claimedN"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "problems.megaminx_ge_48.Challenge",
+  "solution_module": "problems.megaminx_ge_48.Solution",
+  "theorem_names": [
+    "megaminx_ge_48"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

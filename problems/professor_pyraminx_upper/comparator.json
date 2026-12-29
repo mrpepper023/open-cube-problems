@@ -1,0 +1,15 @@
+{
+  "challenge_module": "problems.professor_pyraminx_upper.Challenge",
+  "solution_module": "problems.professor_pyraminx_upper.Solution",
+  "theorem_names": [
+    "professor_pyraminx_upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "claimedN"
+  ]
+}

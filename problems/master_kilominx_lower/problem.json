@@ -1,0 +1,16 @@
+{
+  "slug": "master-kilominx-lower",
+  "title": {
+    "en": "Some Master Kilominx position needs at least N moves",
+    "ja": "マスターキロミンクスに N 手以上かかる局面があることの証明"
+  },
+  "type": "record",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null,
+  "record": {
+    "better": "higher",
+    "current": null
+  }
+}

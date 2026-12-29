@@ -1,0 +1,15 @@
+{
+  "challenge_module": "problems.megaminx_upper.Challenge",
+  "solution_module": "problems.megaminx_upper.Solution",
+  "theorem_names": [
+    "megaminx_upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "claimedN"
+  ]
+}

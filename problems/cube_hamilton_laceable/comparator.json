@@ -1,0 +1,12 @@
+{
+  "challenge_module": "problems.cube_hamilton_laceable.Challenge",
+  "solution_module": "problems.cube_hamilton_laceable.Solution",
+  "theorem_names": [
+    "cube_hamilton_laceable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

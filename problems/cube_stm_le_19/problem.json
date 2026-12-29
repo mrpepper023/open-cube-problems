@@ -1,0 +1,12 @@
+{
+  "slug": "cube-stm-le-19",
+  "title": {
+    "en": "Can every 3×3×3 be solved in 19 moves if middle layers count as one?",
+    "ja": "中層も 1 手と数えると、3×3×3 は必ず 19 手以内で解けるか"
+  },
+  "type": "open",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null
+}

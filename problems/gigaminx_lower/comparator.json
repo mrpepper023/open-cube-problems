@@ -1,0 +1,15 @@
+{
+  "challenge_module": "problems.gigaminx_lower.Challenge",
+  "solution_module": "problems.gigaminx_lower.Solution",
+  "theorem_names": [
+    "gigaminx_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "claimedN"
+  ]
+}

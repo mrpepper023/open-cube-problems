@@ -1,0 +1,15 @@
+{
+  "challenge_module": "problems.cube_htm_lower.Challenge",
+  "solution_module": "problems.cube_htm_lower.Solution",
+  "theorem_names": [
+    "htm_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": [
+    "claimedN"
+  ]
+}

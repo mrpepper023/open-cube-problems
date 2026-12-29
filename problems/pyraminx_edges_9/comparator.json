@@ -1,0 +1,12 @@
+{
+  "challenge_module": "problems.pyraminx_edges_9.Challenge",
+  "solution_module": "problems.pyraminx_edges_9.Solution",
+  "theorem_names": [
+    "pyraminx_edges_le_9"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

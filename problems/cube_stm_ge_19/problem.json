@@ -1,0 +1,12 @@
+{
+  "slug": "cube-stm-ge-19",
+  "title": {
+    "en": "Does some 3×3×3 position need 19 moves if middle layers count as one?",
+    "ja": "中層も 1 手と数えても、19 手かかる 3×3×3 の局面はあるか"
+  },
+  "type": "open",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null
+}

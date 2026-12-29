@@ -1,0 +1,12 @@
+{
+  "slug": "cube-hamilton-laceable",
+  "title": {
+    "en": "Walk through every position of the 3×3×3 exactly once",
+    "ja": "3×3×3 のすべての状態を 1 回ずつ通って、任意の状態へ行けるか"
+  },
+  "type": "open",
+  "statementVersion": 1,
+  "status": "open",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null
+}

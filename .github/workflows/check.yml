@@ -1,0 +1,65 @@
+name: check
+
+# Submitted Lean code is arbitrary code.  This workflow therefore has a read-only token, no secrets
+# and no shared cache; it checks out the BASE of the pull request, and tools/judge.py copies only the
+# solution files from the submitted commit.  The proof is built inside the comparator's sandbox.
+#
+# A pull request can change its own copy of this file, so a green mark on a pull request is a
+# preview.  The binding result is the run from `main`: "Run workflow" with the number of the pull
+# request, or the run after the merge.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Number of the pull request to judge
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || inputs.pr || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  proof:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      PR: ${{ github.event.pull_request.number || inputs.pr }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch the submitted commit (not checked out)
+        run: |
+          [[ "$PR" =~ ^[0-9]+$ ]]
+          git fetch --no-tags origin "refs/pull/$PR/head:refs/submission"
+          git rev-parse refs/submission
+      - run: bash tools/ci_setup.sh
+      - name: Judge
+        run: |
+          token=$(openssl rand -hex 16); echo "::stop-commands::$token"   # submitted code can print anything
+          python3 tools/judge.py pr --base HEAD --head refs/submission | tee result.txt
+          status=${PIPESTATUS[0]}
+          echo "::$token::"
+          { echo '```'; cat result.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+
+  library:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: bash tools/ci_setup.sh
+      - run: bash tools/ci_main.sh

@@ -1,0 +1,5 @@
+3x3x3 {'QTM': 21, 'HTM': 18, 'STM': 16, 'ATM': 14}
+3x3x3 super {'QTM': 24, 'HTM': 21, 'STM': 18, 'ATM': 16}
+megaminx {'any angle (HTM)': 48, '72 degrees only': 59}
+megaminx super {'any angle (HTM)': 54, '72 degrees only': 66}
+kilominx (up to rotation) {'any angle (HTM)': 18, '72 degrees only': 22}

@@ -1,0 +1,12 @@
+{
+  "slug": "pyraminx-edges-9",
+  "title": {
+    "en": "The edges of the Pyraminx need at most 9 turns",
+    "ja": "ピラミンクスの辺は 9 手以内"
+  },
+  "type": "example",
+  "statementVersion": 1,
+  "status": "proof-accepted",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null
+}

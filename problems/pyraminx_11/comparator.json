@@ -1,0 +1,13 @@
+{
+  "challenge_module": "problems.pyraminx_11.Challenge",
+  "solution_module": "problems.pyraminx_11.Solution",
+  "theorem_names": [
+    "pyraminx_le_11",
+    "pyraminx_ge_11"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "megaminx-ge-48",
+  "title": {
+    "en": "Some Megaminx position needs at least 48 turns",
+    "ja": "メガミンクスの神の数は 48 手以上"
+  },
+  "type": "practice",
+  "statementVersion": 1,
+  "status": "proof-accepted",
+  "literatureChecked": "2026-12-26",
+  "checkedByPerson": null
+}
